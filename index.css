@@ -1,0 +1,167 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    display: flex;
+    height: 100vh;
+}
+
+/* 왼쪽 리스트 영역 */
+.sidebar {
+    width: 30%;
+    border-right: 1px solid #ddd;
+    background: #f5f5f5;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    flex-shrink: 0;
+    height: 100vh;
+}
+
+.sidebar__item {
+    height: 80px;
+    margin: 10px;
+    background: #ccc;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.sidebar__item.active {
+    background: #bbb;
+    /* 하이라이트 색상 */
+}
+
+/* 오른쪽 상세 영역 */
+.content {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    background: #e5e5e5;
+    height: 100vh;
+}
+
+/* 포스트 영역 (상단 80%) */
+.post {
+    flex: 8;
+    /* 80% */
+    padding: 20px;
+    overflow-y: auto;
+    border-bottom: 1px solid #bbb;
+}
+
+.post h2 {
+    margin: 0 0 20px;
+}
+
+.post .text {
+    line-height: 1.5;
+}
+
+/* 댓글 영역 (하단 20%) */
+.comments {
+    flex: 2;
+    /* 20% */
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 10px;
+}
+
+.commentList {
+    flex: 1;
+    overflow-y: auto;
+    margin-bottom: 10px;
+    padding-right: 5px;
+}
+
+.comment {
+    background: #fff;
+    padding: 8px 10px;
+    margin-bottom: 6px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+.comment .replies {
+    margin-top: 6px;
+    margin-left: 20px;
+    /* 대댓글 들여쓰기 */
+}
+
+.comment .replies .comment {
+    background: #f9f9f9;
+    /* 대댓글 배경 구분 */
+    border-color: #ccc;
+}
+
+.send-box {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.send-box input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+}
+
+.send-box button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 6px;
+    background: #333;
+    color: white;
+    cursor: pointer;
+}
+
+#commentBtn.active {
+    background: #007bff;
+    /* 강조 색상 */
+}
+
+/* ========================= */
+/* 📱 모바일 대응 미디어 쿼리 */
+/* ========================= */
+@media (max-width: 768px) {
+    body {
+        flex-direction: column;
+        /* 세로 배치 */
+        height: auto;
+    }
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        border-right: none;
+        border-bottom: 1px solid #ddd;
+        flex-direction: row;
+        /* 카드뉴스를 가로로 배치 */
+        overflow-x: auto;
+        overflow-y: hidden;
+    }
+
+    .sidebar__item {
+        flex: 0 0 120px;
+        /* 가로 스크롤 아이템 크기 */
+        margin: 10px;
+    }
+
+    .content {
+        width: 100%;
+        height: auto;
+    }
+
+    .post {
+        flex: none;
+        height: auto;
+        max-height: 60vh;
+        /* 모바일에서 스크롤 가능 */
+    }
+
+    .comments {
+        flex: none;
+        height: auto;
+        max-height: 40vh;
+    }
+}

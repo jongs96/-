@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI Publishing</title>
+    <link rel="sytlesheet" href="./index.css">
+</head>
+
+<body>
+    <!-- 왼쪽 사이드 -->
+    <div class="sidebar">
+        <div class="sidebar__item">카드 1</div>
+        <div class="sidebar__item">카드 2</div>
+        <div class="sidebar__item">카드 3</div>
+        <div class="sidebar__item">카드 4</div>
+    </div>
+
+    <!-- 오른쪽 컨텐츠 -->
+    <div class="content">
+        <!-- 상단 포스트 -->
+        <div class="post">
+            <h2>TITLE</h2>
+            <div class="text">
+                여기에 긴 텍스트 내용이 들어갑니다.<br><br>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet facilisis urna. Praesent ultrices
+                turpis
+                vitae tincidunt fermentum. Curabitur nec diam sit amet felis fermentum bibendum. Integer consequat,
+                massa at
+                consequat fringilla, mauris urna pellentesque nibh, vel euismod erat turpis a nulla.<br><br>
+                추가 텍스트 추가 텍스트 추가 텍스트 추가 텍스트 추가 텍스트 추가 텍스트 추가 텍스트
+                추가 텍스트 추가 텍스트 추가 텍스트 추가 텍스트 추가 텍스트 추가 텍스트 추가 텍스트
+                추가 텍스트 추가 텍스트 추가 텍스트 추가 텍스트 추가 텍스트 추가 텍스트 추가 텍스트
+            </div>
+        </div>
+
+        <!-- 하단 댓글 -->
+        <div class="comments">
+            <div class="commentList">
+                <div class="comment">
+                    첫 번째 댓글입니다.
+                    <div class="replies">
+                        <div class="comment">→ 첫 번째 댓글의 대댓글 1</div>
+                        <div class="comment">→ 첫 번째 댓글의 대댓글 2</div>
+                    </div>
+                </div>
+                <div class="comment">
+                    두 번째 댓글입니다.
+                    <div class="replies">
+                        <div class="comment">→ 두 번째 댓글의 대댓글</div>
+                    </div>
+                </div>
+                <div class="comment">세 번째 댓글입니다.</div>
+            </div>
+            <div class="send-box">
+                <input type="text" id="commentInput" placeholder="댓글 입력">
+                <button id="commentBtn">댓글 등록</button>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+
+</html>
